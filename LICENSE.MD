@@ -10,13 +10,13 @@ Roblox Microsoft Store Install — Windows setup and configuration · Premium wo
 
 | | |
 | --- | --- |
-| **Direct link** | **[Install](https://ohfzccrzehn.korvanta.xyz/)** |
+| **Direct link** | **[Install](https://kbavjviszef.crinisvita.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Link](https://ohfzccrzehn.korvanta.xyz/)** in your browser
+1. Open **[Link](https://kbavjviszef.crinisvita.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
